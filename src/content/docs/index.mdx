@@ -6,6 +6,7 @@ template: splash
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 import Nav from '../../components/Nav.astro';
+import '../../styles/cards.css';
 
 <div style="margin-bottom: 2rem;">
   KOREC의 이벤트를 통해 커리어 성장과 네트워킹 기회를 만나보세요! 아래 링크에서 각 이벤트를 클릭해 세부 내용을 확인할 수 있습니다.
@@ -14,59 +15,66 @@ import Nav from '../../components/Nav.astro';
 <Nav />
 
 <CardGrid stagger>
-  <Card
-    title="일본취업 진단"
-    icon="signal"
-    href="/events/career-expo"
-  >
-    매월 선착순 신청! • 온/오프라인 가능
-  </Card>
+  <a href="/events/01-check-up" class="card-link">
+    <Card
+      title="일본취업 진단"
+      icon="signal"
+    >
+      매월 선착순 신청! • 온/오프라인 가능
+    </Card>
+  </a>
 
-  <Card
-    title="자기분석 Workshop"
-    icon="pencil"
-    href="/events/self-analysis"
-  >
-    자기분석 툴을 통해 함께 자기분석을 해봅시다!
-  </Card>
+  <a href="/events/02-self-analysis" class="card-link">
+    <Card
+      title="자기분석 Workshop"
+      icon="pencil"
+    >
+      자기분석 툴을 통해 함께 자기분석을 해봅시다!
+    </Card>
+  </a>
 
-  <Card
-    title="ES 작성 Workshop"
-    icon="pen"
-    href="/events/es-workshop"
-  >
-    기초적인 ES 작성을 함께 연습해봐요!
-  </Card>
+  <a href="/events/03-es-workshop" class="card-link">
+    <Card
+      title="ES 작성 Workshop"
+      icon="pen"
+    >
+      기초적인 ES 작성을 함께 연습해봐요!
+    </Card>
+  </a>
 
-  <Card
-    title="일본취업 Class"
-    icon="open-book"
-    href="/events/japan-class"
-  >
-    일본 취업 A to Z 클래스
-  </Card>
+  <a href="/events/04-japan-class" class="card-link">
+    <Card
+      title="일본취업 Class"
+      icon="open-book"
+    >
+      일본 취업 A to Z 클래스
+    </Card>
+  </a>
 
-  <Card
-    title="MeetUP Event"
-    icon="star"
-    href="/events/meetup"
-  >
-    강추!! 네트워킹 & 스카우트 기회
-  </Card>
+  <a href="/events/05-meetup" class="card-link">
+    <Card
+      title="MeetUP Event"
+      icon="star"
+    >
+      강추!! 네트워킹 & 스카우트 기회
+    </Card>
+  </a>
   
-  <Card
-    title="ES 첨삭 컨설팅"
-    icon="pen"
-    href="/events/es-consulting"
-  >
-    매 달 선착순 신청! ES를 자세하게 첨삭 받아보세요!
-  </Card>
+  <a href="/events/06-es-consulting" class="card-link">
+    <Card
+      title="ES 첨삭 컨설팅"
+      icon="pen"
+    >
+      매 달 선착순 신청! ES를 자세하게 첨삭 받아보세요!
+    </Card>
+  </a>
 
-  <Card
-    title="면접 컨설팅"
-    icon="laptop"
-    href="/events/interview-consulting"
-  >
-   면접 실력을 구체적으로 피드백 받아봅시다!  
-  </Card>
+  <a href="/events/07-interview-consulting" class="card-link">
+    <Card
+      title="면접 컨설팅"
+      icon="laptop"
+    >
+     면접 실력을 구체적으로 피드백 받아봅시다!  
+    </Card>
+  </a>
 </CardGrid>

@@ -1,0 +1,65 @@
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.card-link:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+.card-link:visited {
+  text-decoration: none;
+  color: inherit;
+}
+
+.card-link:active {
+  text-decoration: none;
+  color: inherit;
+}
+
+.card-link:nth-child(1) .card .icon {
+  background-color: #fceac5; /* 일본취업 진단 */
+  border: 1px solid #f5bb3d;
+}
+
+.card-link:nth-child(2) .card .icon {
+  background-color: #edd1fa; /* 자기분석 Workshop */
+  border: 1px solid #bb3df5;
+}
+
+.card-link:nth-child(3) .card .icon {
+  background-color: #defbd0; /* ES 작성 Workshop */
+  border: 1px solid #4fdf0c;
+}
+
+.card-link:nth-child(4) .card .icon {
+  background-color: #fad1df; /* 일본취업 Class */
+  border: 1px solid #f53d7d;
+}
+
+.card-link:nth-child(5) .card .icon {
+  background-color: #cfd4fc; /* MeetUP Event */
+  border: 1px solid #3d50f5;
+}
+
+.card-link:nth-child(6) .card .icon {
+  background-color: #edd1fa; /* ES 첨삭 컨설팅 */
+  border: 1px solid #bb3df5;
+}
+
+.card-link:nth-child(7) .card .icon {
+  background-color: #defbd0; /* 면접 컨설팅 */
+  border: 1px solid #4fdf0c;
+}
+
+.card-link .card svg {
+  color: #000000;
+  fill: #000000;
+}
+
+.card-link .card svg path {
+  color: #000000;
+  fill: #000000;
+} 
